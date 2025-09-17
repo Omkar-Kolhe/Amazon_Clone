@@ -1,0 +1,428 @@
+*{
+    padding:0;
+    margin:0;
+    border:border-box;
+    font-family: Arial;
+    height: auto;
+    width: auto;
+}
+
+/* Navbar */
+
+.navbar{
+    height:80px;
+    background-color:#232f3e;
+    color:white;
+    display:flex;
+    z-index: -1;
+    justify-content: space-evenly;
+}
+
+.logoo{
+    position:absolute;
+    top:12px;
+    padding-left: 10px;
+    padding-right: 18px;
+    left:px;
+    height:60px;
+    width:126px;
+    background-image: url("smilee.png");
+    background-size:cover;
+}
+
+h3{
+    font-size: 2.25rem;
+    width:110px;
+    text-align: center;
+    position: relative;
+    top:4px;
+    left:15px;
+    z-index: 1;
+    
+}
+
+.logoo{
+    /* padding-top:5px; */
+    border:2px solid transparent;
+}
+
+.logoo:hover{
+     /* padding-top:5px; */
+    border:2px solid white;
+}
+
+
+/* box2 */
+
+.nav-address{
+    height:46px;
+    width:80px;
+    position: relative;
+    top:10px;
+    left:40px;
+    bottom:5px;
+}
+
+.border{
+    /* padding:6x; */
+    border:2px solid transparent;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top:10px;
+    padding-bottom: 5px;
+    margin-right:10px;
+    margin-left:-10px;
+}
+
+.border:hover{
+    border:2px solid white;
+}
+
+/* .border-two{
+
+}
+
+.border-two:hover{
+    border:2px solid white;
+} */
+
+.add-first{
+  font-size:0.85rem;
+  position: relative;
+  left:15px;
+}
+
+.add-second{
+     font-size:1rem;
+     font-weight: bolder;
+}
+
+.icon{
+    display:flex;
+}
+
+/* Box3 */
+
+.search{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 45px;
+    width:620px;
+    display: flex;
+    justify-content: space-between;
+}
+
+input{
+ padding-right: 400px;
+ padding-left:0px;
+ font-size: 18px;
+}
+
+select{
+    padding-right: 8px;
+    padding-left: 10px;
+    border-top-left-radius:5px;
+    border-bottom-left-radius:5px;
+    border: none;
+    background-color: #f3f3f3;
+}
+
+.search-icon {
+    height: 45px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: orange;
+    color: black;
+    cursor: pointer;
+    border-top-right-radius:5px;
+    border-bottom-right-radius:5px;
+    border: 0;
+}
+
+.search-bar {
+    flex-grow: 1;
+    font-size: 1rem;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+/* box4 */
+
+#coun{
+  position: relative;
+    top:15px;
+    height:50px;
+    background-color:#232f3e;
+    border: 0;
+    font-size: 1rem;
+}
+
+/* Box5 ande Box6 */
+
+.accounts{
+    position: relative;
+    top:19px;
+    height:50px;
+    background-color: #232f3e;
+}
+
+.link{
+    font-weight: bolder;
+    background-color: #232f3e;
+    color: white;
+    border: 0;
+    position: relative;
+    right:13px;
+    font-size: 1rem;
+}
+
+.sign{
+    font-size: 0.85rem;
+}
+
+/* Box7 */
+
+.cart{
+    display: flex;
+}
+
+.carttt{
+    position: relative;
+    top:32px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+/* Panel */
+
+.panel{
+    background-color: #344861;
+    display: flex;
+    color:white;
+}
+
+.panel-second{
+    display: flex;
+    height: 50px;
+    align-items: center;
+    padding-left: 10px;   
+}
+
+#all{
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-left: 0px;
+}
+
+.panel-third > p{
+    margin-left: 0px;
+}
+
+.panel-third{
+    position: relative;
+    left:-30px;
+    display: flex;
+    height: 50px;
+    width:3900px;
+    align-items: center;
+    margin-left:15px;
+    padding-left:0px;
+    font-size: 0.9rem;
+
+}
+.panel-fourth{
+    display: flex;
+    align-items: center;
+    height: 50px;
+    width:700px;
+    font-size:1rem;
+    font-weight:bold
+}
+
+/* Hero Section */
+
+.hero-section{
+    font-size: 0.86rem;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    background-image: url("hero.jpg");
+    background-size: cover;
+    /* position: relative; */
+}
+
+.hero-section p{
+    background-color: white;
+    height: 40px;
+    width: 80%;
+    margin-bottom:20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#link{
+    color:#007185;
+    text-decoration: none;
+}
+
+/* Box Section */
+
+.box-sec{
+    display: flex;
+    flex-wrap: wrap;
+    /* box-shadow: #000000; */
+    background-color: rgb(249, 231, 254);
+    height:860px;
+    justify-content: space-evenly;
+}
+
+.box-section{
+    height:400px;
+    display: flex;
+    gap:15px;
+    margin:-10px 15px 15px 15px;
+    justify-content: space-evenly;
+    /* position: relative; */
+    /* z-index: 1; */
+  
+}
+
+.box{
+   height:400px;
+    background-color: white;
+}
+
+.img-des{
+ padding:10px;
+ position: relative;
+ left:5px;
+}
+
+img{
+    height:300px;
+    width:325px;
+    background-size: cover;
+    margin-left: 1rem;
+    margin-right:5px;
+}
+
+.see{
+ padding:10px;
+ position: relative;
+ left:5px;
+ color:#007185;
+ cursor:pointer;
+}
+
+/* Footer */
+
+.back{
+    background-color: #304258;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1rem;
+}
+
+.margin{
+    height: 400px;
+    background-color: #232f3e;
+    display: flex;
+    justify-content: space-evenly;
+    color: #DDDDDD;
+}
+
+.know{
+    height:350px;
+    text-align: center;
+    vertical-align: middle;
+    padding:10px;
+    margin-top: 50px;
+}
+
+.know > p{
+    margin-top: 15px;
+}
+
+b{
+   font-size: larger;
+   font-weight: bolder; 
+}
+
+.amazonlogo-two{
+    border-top: 1px solid white;
+    height: 75px;
+    background-color:#232f3e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+}
+
+
+#amazontwo{
+    position: relative;
+    top:-9px;
+}
+
+#amazonthree{
+    position: relative;
+    top:4px;
+    background-image: url("smilee.png");
+   background-size: cover;
+}
+
+.conditions{
+    color: white;
+    height: 60px;
+    background-color: #19212b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:5px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    /* align-items: center; */
+}
+
+div > ul > li{
+    margin-left: 20px;;
+    margin-right: 20px;;
+}
+div > ul > button{
+   background-color: rgb(29, 215, 215);
+   border: 2px solid white;
+   color: rgb(1, 1, 12);
+   padding: 2px;
+   position: relative;
+   top:-2px;
+   left:-12px;
+   border-radius: 15px;
+   font-size: 0.7rem;
+   text-align: center;
+   /* vertical-align: middle; */
+}
+
+.copyright{
+    color: white;
+    background-color: #19212b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright > p{
+    position: relative;
+    top: -21.5px;
+    font-size: 0.85rem;
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <header>
+
+        <!-- Navbar -->
+
+        <div class="navbar">
+            <div class="nav-logo">
+                <div class="logo">
+                    <h3>amazon</h3>
+                    <div class="logoo">
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-address border">
+                <p class="add-first">Deliver to</p>
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="" fill="currentColor"
+                        class="bi bi-geo-alt" viewBox="0 0 16 16">
+                        <path
+                            d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10" />
+                        <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                    </svg>
+                    <p class="add-second">India</p>
+                </div>
+            </div>
+
+            <div class="search">
+                <select id="all">
+                    <option value="all">All</option>
+                </select>
+                <input class="search-bar" placeholder="Search Amazon">
+                <button class="search-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" fill="currentColor"
+                        class="bi bi-search" viewBox="0 0 16 16">
+                        <path
+                            d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="country">
+                <select id="coun" class="link">
+                    <option value="EN">EN</option>
+                    <option value="IN">IN</option>
+                    <option value="UK">UK</option>
+                    <option value="RU">RU</option>
+                </select>
+            </div>
+
+            <div class="accounts">
+                <p class="sign">Hello,Sign in</p>
+                <select class="link">
+                    <option value="">Accounts & Links</optio>
+                </select>
+            </div>
+
+            <div class="accounts link">
+                <p class="sign">Returns</p>
+                <p>& Orders</p>
+            </div>
+
+            <div class="cart">
+                <svg id="cartt" xmlns="http://www.w3.org/2000/svg" width="40" height="70" fill="currentColor"
+                    class="bi bi-cart" viewBox="0 0 16 16">
+                    <path
+                        d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+                </svg>
+                <p class="carttt">Cart</p>
+            </div>
+        </div>
+
+        <!-- Panel -->
+
+        <div class="panel">
+            <div class="panel-second ">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-list"
+                    viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+                </svg>
+                <p id="all" class="border">All</p>
+            </div>
+            <div class="panel-third">
+                <p class="border">Today's Deals</p>
+                <p class="border">Registry</p>
+                <p class="border">Prime Video</p>
+                <p class="border">Gift Cards</p>
+                <p class="border">Customer Service</p>
+                <p class="border">Sell</p>
+            </div>
+            <div class="panel-fourth">
+                <p>Shop Deals in Electronics</p>
+            </div>
+        </div>
+    </header>
+    <div class="hero-section">
+        <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.<a
+                target="_blank" id="link" href="https://www.amazon.in/"> Click here to go to <b>Original</b> amazon.in</a></p>
+    </div>
+
+    <div class="box-sec">
+        <div class="box">
+            <div class="img-des">
+                <h2>Gaming Setup</h2>
+            </div>
+            <div class="img"><img src="box1.jpg" alt="PC"></div>
+            <div class="see">See More</div>
+        </div>
+        <div class="box">
+            <div class="img-des">
+                <h2>Toys</h2>
+            </div>
+            <div class="img"><img src="box2.jpg" alt="Toys"></div>
+            <div class="see">See All Offers</div>
+        </div>
+        <div class="box">
+            <div class="img-des">
+                <h2>Dumbbell</h2>
+            </div>
+            <div class="img"><img src="box3.jpg" alt="Dumbbell"></div>
+            <div class="see">Explore More</div>
+        </div>
+        <div class="box">
+            <div class="img-des">
+                <h2>Gym Instruments</h2>
+            </div>
+            <div class="img"><img src="box4.jpg" alt="Gym Instruments"></div>
+            <div class="see">See More</div>
+        </div>
+        <div class="box">
+            <div class="img-des">
+                <h2>Sofa</h2>
+            </div>
+            <div class="img"><img src="box5.jpg" alt="Sofa"></div>
+            <div class="see">Explore All</div>
+        </div>
+        <div class="box">
+            <div class="img-des">
+                <h2>Mobile One Plus</h2>
+            </div>
+            <div class="img"><img src="box6.jpg" alt="Mobile One Plus"></div>
+            <div class="see">See More</div>
+        </div>
+        <div class="box">
+            <div class="img-des">
+                <h2>Watch</h2>
+            </div>
+            <div class="img"><img src="box7.jpg" alt="Watch"></div>
+            <div class="see">See All Offers</div>
+        </div>
+        <div class="box">
+            <div class="img-des">
+                <h2>Super Bike</h2>
+            </div>
+            <div class="img"><img src="box8.jpg" alt="Super Bike"></div>
+            <div class="see">See More</div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="back">
+            <p>Back to Top</p>
+        </div>
+        <div class="About">
+            <div class="margin">
+
+                <div class="get know first">
+                    <p><b>Get to Know Us</b></p>
+                    <p>Careers</p>
+                    <p>Blog</p>
+                    <p>Investor Relations</p>
+                    <p>Amazon Devices</p>
+                    <p>About Amazon</p>
+                </div>
+
+                <div class="money know second">
+                    <p><b>Make Money with Us</b></p>
+                    <p>Sell products on Amazon</p>
+                    <p>Sell on Amazon Business</p>
+                    <p>Sell apps on Amazon</p>
+                    <p>Become an Affiliate</p>
+                    <p>Advertise Your Products</p>
+                    <p>Self-Publish with Us</p>
+                    <p>Host an Amazon Hub</p>
+                    <p>See More Make Money with Us</p>
+                </div>
+
+                <div class="payment know third">
+                    <p><b>Amazon Payment Products</b></p>
+                    <p>Sell products on Amazon</p>
+                    <p>Shop with Points</p>
+                    <p>Reload Your Balance</p>
+                    <p>Amazon Currency Converter </p>
+                </div>
+
+                <div class="Help know fourth">
+                    <p><b>Let Us Help You</b></p>
+                    <p>Amazon and COVID-19</p>
+                    <p>Your Account</p>
+                    <p>Your Orders</p>
+                    <p>Shipping Rates & Policies</p>
+                    <p>Manage Your Content and Devices</p>
+                    <p>Help</p>
+                </div>
+            </div>
+        </div>
+        <div class="amazonlogo-two">
+            <div class="logo">
+                <h3 id="amazontwo">amazon</h3>
+                <div id="amazonthree"></div>
+                <div class="logoo"></div>
+            </div>
+        </div>
+        <div class="conditions">
+            <div>
+                <ul>
+                    <li>Conditions of Use</li>
+                    <li>Privacy Notice</li>
+                    <li>Customer Health Data Privacy Disclosure</li>
+                    <li>Your Ads Privacy Choices</li>
+                    <button><svg xmlns="http://www.w3.org/2000/svg" width="15" height="11" fill="currentColor"
+                            class="bi bi-check-circle" viewBox="0 0 16 16">
+                            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                            <path
+                                d="m10.97 4.97-.02.022-3.473 4.425-2.093-2.094a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-1.071-1.05" />
+                        </svg>Yes/No</button>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&#169 1996-2025.Amazon.com, Inc. or its affiliates</p>
+        </div>
+    </footer>
+</body>
+
+</html>
